@@ -5,12 +5,12 @@ A clean, minimal browser-based color picker that uses your device camera.
 ## Features
 
 - Live camera feed
-- **Draggable crosshair** — place it exactly on the object you want to sample
+- **Draggable crosshair** place it exactly on the object you want to sample
 - Samples color from the selected area
 - Beautiful organic color-spread animation when a color is picked
 - Displays the HEX code with one-click copy
 - Automatic text contrast (black/white) based on the picked color
-- Pure HTML, CSS & JavaScript — no frameworks or external libraries
+- Pure HTML, CSS & JavaScript no frameworks or external libraries
 
 ## How to use
 
@@ -29,6 +29,6 @@ A clean, minimal browser-based color picker that uses your device camera.
 
 ## Files
 
-- `index.html` — main structure
-- `style.css` — styles and animations
-- `script.js` — camera, color sampling, and interactions
+- `index.html` >>> main structure
+- `style.css` >>> styles and animations
+- `script.js` >>> camera, color sampling, and interactions
