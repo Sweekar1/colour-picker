@@ -14,7 +14,7 @@ A clean, minimal browser-based color picker that uses your device camera.
 
 ## How to use
 
-1. Open `index.html` in a modern browser (Chrome, Edge, or Firefox recommended)
+1. Open `index.html` in a modern browser (Chrome, Brave, Edge, or Firefox recommended)
 2. Allow camera access when prompted
 3. Drag the white circle onto the object you want to sample (or click anywhere on the camera feed)
 4. Click **Pick Color**
