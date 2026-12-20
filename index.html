@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Picker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="camera-container" id="cameraBox">
+    <video id="video" autoplay playsinline></video>
+    <canvas id="canvas"></canvas>
+    <div class="guide" id="guide"></div>
+    <div class="status" id="status">Drag the circle to the object, then click Pick Color</div>
+  </div>
+
+  <div class="controls" id="controls">
+    <button id="pickBtn">Pick Color</button>
+  </div>
+
+  <div class="spread-layer" id="spreadLayer"></div>
+
+  <div class="result" id="result">
+    <div class="hex" id="hexDisplay">#000000</div>
+    <button class="copy-btn" id="copyBtn">Copy Hex</button>
+    <button class="again-btn secondary" id="againBtn">Pick Another</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
